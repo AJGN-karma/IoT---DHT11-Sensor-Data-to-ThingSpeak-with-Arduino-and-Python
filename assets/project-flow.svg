@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-labelledby="title desc">
+  <title id="title">Sensor data flow</title>
+  <desc id="desc">DHT11 sends readings to Arduino, Python uploads fields to ThingSpeak, and dashboards display temperature and humidity</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1e293b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="360" rx="24" fill="#020617"/>
+
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f8fafc" text-anchor="middle">
+    <g transform="translate(55 100)">
+      <rect width="205" height="160" rx="18" fill="url(#card)" stroke="#38bdf8" stroke-width="2"/>
+      <circle cx="102" cy="58" r="32" fill="#0c4a6e"/>
+      <path d="M102 26v64M70 58h64" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
+      <text x="102" y="118" font-size="24" font-weight="700">DHT11</text>
+      <text x="102" y="145" fill="#94a3b8" font-size="16">Temperature + Humidity</text>
+    </g>
+
+    <g transform="translate(330 100)">
+      <rect width="205" height="160" rx="18" fill="url(#card)" stroke="#22d3ee" stroke-width="2"/>
+      <rect x="50" y="35" width="105" height="74" rx="8" fill="#0e7490"/>
+      <circle cx="72" cy="57" r="7" fill="#67e8f9"/>
+      <circle cx="72" cy="82" r="7" fill="#67e8f9"/>
+      <circle cx="134" cy="57" r="7" fill="#67e8f9"/>
+      <text x="102" y="118" font-size="24" font-weight="700">Arduino Uno</text>
+      <text x="102" y="145" fill="#94a3b8" font-size="16">Serial output</text>
+    </g>
+
+    <g transform="translate(605 100)">
+      <rect width="205" height="160" rx="18" fill="url(#card)" stroke="#34d399" stroke-width="2"/>
+      <circle cx="102" cy="58" r="32" fill="#14532d"/>
+      <text x="102" y="68" fill="#86efac" font-size="38" font-weight="700">Py</text>
+      <text x="102" y="118" font-size="24" font-weight="700">Python</text>
+      <text x="102" y="145" fill="#94a3b8" font-size="16">Parse + API upload</text>
+    </g>
+
+    <g transform="translate(880 100)">
+      <rect width="165" height="160" rx="18" fill="url(#card)" stroke="#60a5fa" stroke-width="2"/>
+      <path d="M30 94c0-28 20-48 46-48 24-32 68-13 68 22 22 2 30 26 10 42H40c-8-2-10-9-10-16z" fill="#1d4ed8" opacity="0.8"/>
+      <text x="82" y="118" font-size="21" font-weight="700">ThingSpeak</text>
+      <text x="82" y="145" fill="#94a3b8" font-size="16">Cloud dashboard</text>
+    </g>
+
+    <path d="M260 180h70" stroke="#38bdf8" stroke-width="5" marker-end="url(#arrow)">
+      <animate attributeName="stroke-dasharray" values="0 130;130 0" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M535 180h70" stroke="#38bdf8" stroke-width="5" marker-end="url(#arrow)">
+      <animate attributeName="stroke-dasharray" values="0 130;130 0" dur="2s" begin="0.35s" repeatCount="indefinite"/>
+    </path>
+    <path d="M810 180h70" stroke="#38bdf8" stroke-width="5" marker-end="url(#arrow)">
+      <animate attributeName="stroke-dasharray" values="0 130;130 0" dur="2s" begin="0.7s" repeatCount="indefinite"/>
+    </path>
+
+    <text x="295" y="76" fill="#67e8f9" font-size="16">Data bus</text>
+    <text x="570" y="76" fill="#86efac" font-size="16">HTTP POST</text>
+    <text x="840" y="76" fill="#93c5fd" font-size="16">Live charts</text>
+  </g>
+</svg>

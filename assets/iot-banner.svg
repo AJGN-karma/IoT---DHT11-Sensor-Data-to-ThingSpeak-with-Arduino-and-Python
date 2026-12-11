@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">DHT11 IoT Monitoring System</title>
+  <desc id="desc">Animated banner for an Arduino, DHT11, Python and ThingSpeak project</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#172554"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="260" rx="24" fill="url(#background)"/>
+  <circle cx="1038" cy="32" r="116" fill="#22d3ee" opacity="0.07"/>
+  <circle cx="115" cy="226" r="150" fill="#38bdf8" opacity="0.06"/>
+
+  <g transform="translate(88 64)" fill="none" stroke="#94a3b8" stroke-width="3">
+    <rect x="0" y="34" width="118" height="82" rx="12" fill="#1e293b" stroke="#38bdf8"/>
+    <circle cx="24" cy="58" r="6" fill="#22d3ee" stroke="none"/>
+    <circle cx="24" cy="82" r="6" fill="#22d3ee" stroke="none"/>
+    <circle cx="24" cy="106" r="6" fill="#22d3ee" stroke="none"/>
+    <path d="M118 58h76M118 82h76M118 106h76" stroke="#67e8f9"/>
+  </g>
+
+  <g transform="translate(315 72)" fill="none" stroke="#94a3b8" stroke-width="3">
+    <rect x="0" y="0" width="170" height="112" rx="10" fill="#334155" stroke="#38bdf8"/>
+    <rect x="36" y="28" width="98" height="72" rx="8" fill="#0f172a"/>
+    <circle cx="85" cy="64" r="18" fill="#22d3ee" opacity="0.18" stroke="#22d3ee"/>
+    <path d="M85 64V43" stroke="#67e8f9" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(530 48)" fill="none" stroke="#94a3b8" stroke-width="3">
+    <rect x="0" y="34" width="150" height="112" rx="10" fill="#1e293b" stroke="#34d399"/>
+    <rect x="24" y="58" width="102" height="64" rx="4" fill="#020617"/>
+    <polyline points="32,104 48,96 64,100 80,76 96,88 116,62" stroke="#34d399" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite"/>
+    </polyline>
+  </g>
+
+  <g transform="translate(730 60)" fill="none" stroke="#94a3b8" stroke-width="3">
+    <path d="M32 112h176a32 32 0 0 0 0-64c-2-44-58-66-91-38-38-16-74 14-66 52-24 4-38 22-38 50z" fill="#1e293b" stroke="#60a5fa"/>
+    <circle cx="92" cy="72" r="32" fill="#2563eb" opacity="0.25"/>
+  </g>
+
+  <g stroke="url(#glow)" stroke-width="4" stroke-linecap="round">
+    <path d="M206 122h109" stroke-dasharray="12 10">
+      <animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M485 122h45" stroke-dasharray="12 10">
+      <animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M680 122h50" stroke-dasharray="12 10">
+      <animate attributeName="stroke-dashoffset" from="44" to="0" dur="1.2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <g filter="url(#softGlow)">
+    <circle cx="1008" cy="130" r="22" fill="#34d399">
+      <animate attributeName="r" values="18;24;18" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="92" y="238" fill="#e2e8f0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">DHT11</text>
+  <text x="334" y="238" fill="#e2e8f0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">ARDUINO</text>
+  <text x="558" y="238" fill="#e2e8f0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">PYTHON</text>
+  <text x="784" y="238" fill="#e2e8f0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">THINGSPEAK</text>
+</svg>
